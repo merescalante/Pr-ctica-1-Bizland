@@ -1,0 +1,102 @@
+body {
+    background-color: beige;
+}
+
+#topbar {
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* #topbar i{
+    margin-left: 10px;
+} */
+
+
+.margen-10-izquieda {
+    margin-left: 10px;
+}
+
+#menu {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano {
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+#hero {
+    background-image: url('../img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.azulito {
+    color: #106eea;
+
+}
+
+.sombras {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.icono-grande {
+    font-size: 50px;
+    color: #106eea;
+}
+
+.margen_lados-20 {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.margen_lados_interior-20 {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.titulo_pequeno_azul {
+    color: #106eea;
+    font-weight: bold;
+    background-color: rgb(165, 196, 224);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#about-us {
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background-color: #f5f9ff;
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
